@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yewspire Garden Studio | About Our Natural Ethos</title>
+    <meta name="description" content="Discover the story, values, and passionate team behind Yewspire Garden Studio. We craft sustainable gardens and share eco-friendly wisdom.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf7f0;
+            color: #2c2b28;
+            line-height: 1.6;
+        }
+
+        /* Green & Brown Theme - consistent with homepage */
+        :root {
+            --forest-green: #2c5e2e;
+            --olive-green: #4a6b3c;
+            --moss-green: #6b8c42;
+            --earth-brown: #6b4c3a;
+            --clay-brown: #8b5a3c;
+            --sand-brown: #c2a575;
+            --cream: #f9f3e6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--forest-green), var(--olive-green));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--earth-brown);
+        }
+
+        .logo h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            font-family: 'Georgia', serif;
+        }
+
+        .logo p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--sand-brown);
+        }
+
+        nav {
+            background-color: var(--earth-brown);
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--cream);
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffe1a0;
+            text-decoration: underline;
+        }
+
+        .page-hero {
+            background: linear-gradient(rgba(44, 94, 46, 0.75), rgba(107, 76, 58, 0.85)), url('https://images.pexels.com/photos/1128318/pexels-photo-1128318.jpeg?auto=compress&cs=tinysrgb&w=1600');
+            background-size: cover;
+            background-position: center 40%;
+            min-height: 40vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 3rem 1rem;
+        }
+
+        .page-hero h1 {
+            font-size: 3.2rem;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+            margin-bottom: 0.5rem;
+        }
+
+        .page-hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--forest-green);
+            margin-bottom: 2rem;
+            border-bottom: 3px solid var(--sand-brown);
+            display: inline-block;
+            width: auto;
+        }
+
+        .about-story {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            align-items: center;
+        }
+
+        .story-text {
+            flex: 2;
+        }
+
+        .story-text h2 {
+            color: var(--earth-brown);
+            font-size: 1.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .story-text p {
+            margin-bottom: 1rem;
+        }
+
+        .story-image {
+            flex: 1.2;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+        }
+
+        .story-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .value-card {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 28px;
+            text-align: center;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            border-bottom: 5px solid var(--moss-green);
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .value-card h3 {
+            color: var(--forest-green);
+            margin-bottom: 0.8rem;
+            font-size: 1.6rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .team-member {
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: 0.2s;
+        }
+
+        .team-member img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .team-member h3 {
+            margin-top: 1rem;
+            color: var(--olive-green);
+            font-size: 1.5rem;
+        }
+
+        .team-member .role {
+            color: var(--clay-brown);
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .team-member p {
+            padding: 0 1rem 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .sustainability-badge {
+            background: linear-gradient(120deg, #e9e1d4, #f4ecd9);
+            border-radius: 48px;
+            padding: 2rem;
+            margin: 3rem 0;
+            text-align: center;
+            border: 1px solid var(--sand-brown);
+        }
+
+        .sustainability-badge h3 {
+            font-size: 2rem;
+            color: var(--forest-green);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--clay-brown);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            margin-top: 0.5rem;
+        }
+
+        .btn:hover {
+            background-color: var(--earth-brown);
+            transform: scale(1.02);
+        }
+
+        footer {
+            background-color: var(--forest-green);
+            color: var(--cream);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+            border-top: 8px solid var(--clay-brown);
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .page-hero h1 { font-size: 2.2rem; }
+            nav a { display: inline-block; margin: 0.5rem; }
+            .story-text h2 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🌱 Yewspire Garden Studio</h1>
+            <p>Where the earth meets inspiration</p>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms Of Privacy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="cookies.html">Cookies Policy</a>
+    </nav>
+
+    <section class="page-hero">
+        <div>
+            <h1>Our Story — Rooted in Nature</h1>
+            <p>Decades of wisdom, a passion for living soil, and a commitment to timeless landscapes.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- main about narrative -->
+        <div class="about-story">
+            <div class="story-text">
+                <h2>🌿 From a Dream to a Thriving Studio</h2>
+                <p>Founded in 2012 by horticulturist Eliza Thorne, Yewspire Garden Studio began as a tiny plant nursery in the heart of Evergreen Valley. Inspired by the ancient yew trees that dot the English countryside and the brown, fertile earth beneath her boots, Eliza envisioned a space where gardening returned to its roots — organic, regenerative, and full of wonder.</p>
+                <p>Today, Yewspire has grown into a dedicated team of landscape designers, botanists, and educators who share one belief: gardens are living art that should sustain both people and the planet. We don't just plant flowers; we cultivate ecosystems. From heirloom seed saving to no-dig vegetable patches, our approach revives traditional methods while embracing modern ecological science.</p>
+                <p>Our studio name combines 'Yew' — representing longevity, resilience, and the evergreen spirit — with 'spire,' a nod to the upward growth and aspiration of every gardener. Whether you have a windowsill or five acres, we're here to help you grow in harmony with nature.</p>
+                <a href="#" class="btn">Explore Our Services</a>
+            </div>
+            <div class="story-image">
+                <img src="https://images.pexels.com/photos/4108880/pexels-photo-4108880.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Garden studio founders working with soil and plants">
+            </div>
+        </div>
+
+        <!-- Core values section -->
+        <h2 class="section-title" style="display: block; text-align: center;">🌳 Our Deeply Rooted Values</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">🌎</div>
+                <h3>Regenerative Ethics</h3>
+                <p>We go beyond sustainability — building soil carbon, increasing biodiversity, and leaving the land richer than we found it. Every design includes native plants and habitat restoration.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🤝</div>
+                <h3>Community Wisdom</h3>
+                <p>Gardening is storytelling. We host free workshops, seed swaps, and partner with local schools to empower new generations of growers.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🧑‍🌾</div>
+                <h3>Hands-On Teaching</h3>
+                <p>We believe in knowledge transfer — from pruning techniques to composting science. Our blog, courses, and consultations are designed to make you a confident gardener.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🌸</div>
+                <h3>Timeless Beauty</h3>
+                <p>No fleeting trends. We create layered gardens that mature gracefully, using perennials, structural evergreens, and seasonal rhythm to enchant across the years.</p>
+            </div>
+        </div>
+
+        <!-- Meet the team -->
+        <h2 class="section-title" style="display: block; text-align: center;">🍂 Meet the Yewspire Guardians</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="https://images.pexels.com/photos/4246085/pexels-photo-4246085.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Eliza Thorne, head gardener">
+                <h3>Eliza Thorne</h3>
+                <div class="role">Founder & Head of Horticulture</div>
+                <p>Eliza brings 25 years of organic gardening experience. She holds a degree in plant sciences and writes the weekly 'Yewspire Almanac'.</p>
+            </div>
+            <div class="team-member">
+                <img src="https://images.pexels.com/photos/428328/pexels-photo-428328.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Marcus green, landscape designer">
+                <h3>Marcus Green</h3>
+                <div class="role">Landscape Designer & Ecologist</div>
+                <p>Marcus specializes in rain gardens, edible forests, and habitat corridors. His designs have won 'Sustainable Garden of the Year' twice.</p>
+            </div>
+            <div class="team-member">
+                <img src="https://images.pexels.com/photos/6971343/pexels-photo-6971343.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Priya Kaur, seed steward">
+                <h3>Priya Kaur</h3>
+                <div class="role">Seed Bank Curator & Educator</div>
+                <p>Priya manages our heritage seed library and leads children’s gardening programs. She's passionate about preserving rare vegetable varieties.</p>
+            </div>
+            <div class="team-member">
+                <img src="https://images.pexels.com/photos/3730639/pexels-photo-3730639.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tom Whitfield, soil specialist">
+                <h3>Tom Whitfield</h3>
+                <div class="role">Soil Health Specialist</div>
+                <p>Tom is our compost wizard and no-dig advocate. He runs soil testing workshops and creates custom organic amendments for clients.</p>
+            </div>
+        </div>
+
+        <!-- sustainability highlight -->
+        <div class="sustainability-badge">
+            <h3>🌿 100% Peat-Free & Carbon-Conscious</h3>
+            <p>All Yewspire operations are peat-free, and our nursery only uses biodegradable pots. We offset our studio emissions by planting a tree for every new landscape consultation. We're proud to be a partner of the 'Gardening Without Plastic' initiative.</p>
+            <a href="#" class="btn">Read Our Green Charter</a>
+        </div>
+
+        <!-- philosophy and extended mission - more content to match depth -->
+        <div style="margin: 3rem 0;">
+            <h2 class="section-title" style="display: block; text-align: center;">📖 The Yewspire Philosophy: Beyond Organic</h2>
+            <div style="background-color: #fffcf5; padding: 2rem; border-radius: 28px; box-shadow: 0 6px 14px rgba(0,0,0,0.05);">
+                <p style="font-size: 1.1rem;"><strong>“To garden is to believe in tomorrow.”</strong> At Yewspire Garden Studio, we practice <em>holistic horticulture</em> — a system where soil fungi, insects, birds, and humans all thrive. We reject synthetic inputs and instead rely on the intelligence of nature: dynamic compost teas, companion planting, and ecological pest management. Our studio features a living roof grown with sedums, a rainwater cascade system, and a teaching polytunnel where we trial heritage varieties.</p>
+                <p style="margin-top: 1rem;">We also champion ‘climate-adaptive gardening’: selecting resilient plants that withstand both drought and wet winters. Our design team creates landscapes that require minimal watering after establishment, using swales and mulch layers to bank moisture. And because a garden is never finished, we offer continuous mentorship — from seasonal maintenance plans to full-scale garden overhauls. Yewspire isn't just a studio; it's a growing community of earth-lovers who understand that every flower planted is a small act of revolution.</p>
+                <p style="margin-top: 1rem;">We invite you to join our monthly 'Yew Gatherings' — free online talks, in-person volunteer days at the studio gardens, and our renowned seed exchange. Let's cultivate beauty, resilience, and hope, together.</p>
+            </div>
+        </div>
+
+        <!-- Award & Recognition block -->
+        <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin: 2rem 0;">
+            <div style="background: var(--cream); padding: 1rem 2rem; border-radius: 60px; border-left: 6px solid var(--moss-green);">
+                🏆 <strong>UK Garden Media Guild Award</strong> | Best Green Content 2023
+            </div>
+            <div style="background: var(--cream); padding: 1rem 2rem; border-radius: 60px; border-left: 6px solid var(--moss-green);">
+                🌍 <strong>Soil Association License</strong> | Organic & Biodynamic Practices
+            </div>
+            <div style="background: var(--cream); padding: 1rem 2rem; border-radius: 60px; border-left: 6px solid var(--moss-green);">
+                🐝 <strong>Bee Friendly Trust Gold</strong> | Pollinator Corridor Excellence
+            </div>
+        </div>
+
+        <!-- call to action quote -->
+        <div style="text-align: center; margin: 3rem 0 1rem;">
+            <p style="font-size: 1.4rem; font-style: italic; color: var(--earth-brown);">“We don't inherit the earth from our ancestors; we borrow it from our children. Let's leave it greener.”</p>
+            <p style="margin-top: 0.5rem;">— Yewspire Garden Studio motto</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>📍 <strong>Yewspire Garden Studio</strong> — 42 Hedgecroft Lane, Evergreen Valley, EV9 8QT</p>
+            <p>📞 <strong>Garden Helpline:</strong> +44 (0) 7823 456789  |  ✉️ hello@yewspiregarden.com</p>
+            <p>🌿 Opening Hours: Mon–Sat 9am–6pm | Sunday 10am–4pm</p>
+            <p>© 2025 Yewspire Garden Studio — Cultivating Beauty, Naturally.</p>
+        </div>
+    </footer>
+</body>
+</html>

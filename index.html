@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yewspire Garden Studio | Natural Gardening</title>
+    <meta name="description" content="Eco-friendly gardening guides, seasonal tips, and landscape design from Yewspire Garden Studio.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf7f0;
+            color: #2c2b28;
+            line-height: 1.6;
+        }
+
+        /* Green & Brown Theme */
+        :root {
+            --forest-green: #2c5e2e;
+            --olive-green: #4a6b3c;
+            --moss-green: #6b8c42;
+            --earth-brown: #6b4c3a;
+            --clay-brown: #8b5a3c;
+            --sand-brown: #c2a575;
+            --cream: #f9f3e6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--forest-green), var(--olive-green));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--earth-brown);
+        }
+
+        .logo h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            font-family: 'Georgia', serif;
+        }
+
+        .logo p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--sand-brown);
+        }
+
+        nav {
+            background-color: var(--earth-brown);
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--cream);
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffe1a0;
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(44, 94, 46, 0.7), rgba(107, 76, 58, 0.8)), url('https://images.pexels.com/photos/2088370/pexels-photo-2088370.jpeg?auto=compress&cs=tinysrgb&w=1600');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-text h2 {
+            font-size: 3rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .hero-text p {
+            font-size: 1.5rem;
+            max-width: 700px;
+            margin: 1rem auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--clay-brown);
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--earth-brown);
+            transform: scale(1.02);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--forest-green);
+            margin-bottom: 2rem;
+            border-bottom: 3px solid var(--sand-brown);
+            display: inline-block;
+            width: auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            border-bottom: 4px solid var(--moss-green);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            color: var(--forest-green);
+            margin-bottom: 0.5rem;
+        }
+
+        .gardening-tips {
+            background-color: #e9e1d4;
+            padding: 2rem;
+            border-radius: 30px;
+            margin: 2rem 0;
+        }
+
+        .gardening-tips h3 {
+            color: var(--earth-brown);
+            font-size: 1.8rem;
+        }
+
+        footer {
+            background-color: var(--forest-green);
+            color: var(--cream);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+            border-top: 8px solid var(--clay-brown);
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero-text h2 { font-size: 2rem; }
+            nav a { display: inline-block; margin: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🌱 Yewspire Garden Studio</h1>
+            <p>Where the earth meets inspiration</p>
+        </div>
+    </header>
+    <nav>
+         <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Terms Of Privacy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+					<li><a href="cookies.html">Cookies Policy</a></li>
+    </nav>
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Grow in Harmony with Nature</h2>
+            <p>Organic tips • Heirloom seeds • Sustainable design</p>
+            <a href="#" class="btn">Explore Gardens</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">🌸 Featured Gardening Articles</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1479025/pexels-photo-1479025.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Composting bin with organic waste">
+                <div class="card-content">
+                    <h3>How to Start a Compost Pile</h3>
+                    <p>Turn kitchen scraps into black gold. Learn brown-to-green ratios, aeration, and moisture control for rich humus in 6–8 weeks.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2251247/pexels-photo-2251247.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hands planting seedling">
+                <div class="card-content">
+                    <h3>Companion Planting Secrets</h3>
+                    <p>Boost yields naturally. Tomatoes + basil, carrots + onions — use nature’s synergy to reduce pests and improve flavor.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1301856/pexels-photo-1301856.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Watering vegetable garden">
+                <div class="card-content">
+                    <h3>Drought‑Tolerant Landscapes</h3>
+                    <p>Design a stunning garden with lavender, rosemary, sedum, and yarrow that thrives on little water — perfect for dry summers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="gardening-tips">
+            <h3>🌿 Weekly Wisdom from Yewspire</h3>
+            <p><strong>Mulch Matters:</strong> A 3-inch layer of shredded leaves or straw reduces weeds, retains soil moisture, and adds organic matter. Use brown cardboard between rows for no‑till success.</p>
+            <p><strong>Pruning 101:</strong> Always cut at a 45° angle just above an outward-facing bud. Spring‑blooming shrubs (lilac, forsythia) should be pruned right after flowering.</p>
+            <p><strong>Soil pH balance:</strong> Most vegetables prefer 6.0–7.0. Test with a kit; add lime to raise pH or elemental sulfur to lower. Healthy soil = healthy plants.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">📸 Garden Inspiration Gallery</h2>
+        <div class="grid">
+            <div class="card"><img src="https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Raised bed vegetable garden"><div class="card-content"><h3>Raised Bed Veggies</h3></div></div>
+            <div class="card"><img src="https://images.pexels.com/photos/87009/pexels-photo-87009.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Colorful flower border"><div class="card-content"><h3>Perennial Border</h3></div></div>
+            <div class="card"><img src="https://images.pexels.com/photos/2123337/pexels-photo-2123337.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hand watering seeds"><div class="card-content"><h3>Seed Starting</h3></div></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">✍️ Complete Guide to Organic Gardening (Expanded)</h2>
+        <p><strong>Chapter 1 – Understanding Your Microclimate:</strong> Before you dig, observe sun patterns, wind direction, and frost pockets. Yewspire recommends keeping a garden journal for one full season. Note which areas stay damp after rain — those are perfect for ferns, hostas, and astilbes. South‑facing walls create warm microclimates for rosemary and figs.</p>
+        <p><strong>Chapter 2 – Building Living Soil:</strong> Healthy soil is 45% minerals, 25% water, 25% air, and 5% organic matter. Increase that organic matter with leaf mold, well‑rotted manure, or worm castings. Avoid tilling — it destroys fungal networks. Instead, use a broadfork and add compost as a top dressing twice yearly.</p>
+        <p><strong>Chapter 3 – Selecting the Right Plants:</strong> Match plants to your ecoregion. For a green‑and‑brown palette: choose dark heucheras, carex grasses (bronze), astrantia, and chocolate cosmos. Evergreen backdrop: yew (Taxus baccata), boxwood, and holly provide structure. For fragrance: plant daphne, osmanthus, and night‑scented stock.</p>
+        <p><strong>Chapter 4 – Water Wisdom:</strong> Drip irrigation saves up to 60% water compared to sprinklers. Collect rainwater in barrels — it’s warmer and chlorine‑free. Water deeply 1‑2 times/week rather than shallow daily watering to encourage deep roots. Early morning is best to reduce evaporation and fungal disease.</p>
+        <p><strong>Chapter 5 – Natural Pest Control:</strong> Invite beneficial insects: ladybugs (aphids), lacewings (mites), and hoverflies. Plant dill, fennel, and yarrow as refuges. Handpick Japanese beetles into soapy water. Use neem oil for powdery mildew, but never during full sun. A healthy garden rarely needs chemicals.</p>
+        <p><strong>Chapter 6 – Seasonal Calendar:</strong> <br>
+        🌱 Spring: Clean up debris, divide perennials, start warm‑weather seeds indoors after last frost. <br>
+        ☀️ Summer: Mulch heavily, stake tomatoes, deadhead flowers, water consistently. <br>
+        🍂 Autumn: Plant garlic and spring bulbs, rake leaves for leaf mold, protect tender shrubs. <br>
+        ❄️ Winter: Plan next year’s layout, sharpen tools, feed birds, sow microgreens indoors.</p>
+        <p><strong>Chapter 7 – Edible Landscaping:</strong> Combine beauty with bounty. ‘Blueberry’ bushes give fiery autumn color. ‘Kale’ ‘Redbor’ looks ornamental. Nasturtiums are edible flowers that repel aphids. Plant fruit trees like ‘Fuji’ apple or ‘Bartlett’ pear along boundaries. Include perennial vegetables: asparagus, rhubarb, sorrel.</p>
+        <p><strong>Chapter 8 – Container & Small Space Gardening:</strong> No yard? No problem. Use fabric grow bags or self‑watering pots. Grow ‘Patio’ tomatoes, ‘Bush’ cucumbers, and ‘Tumbling Tom’ cherry tomatoes. Vertical trellises for beans and peas. A single 24‑inch pot can yield 15 lbs of potatoes. Use quality potting mix with slow‑release organic fertilizer.</p>
+        <p><strong>Chapter 9 – Herbal Remedies from Your Garden:</strong> Calendula petals for salves, chamomile for tea, echinacea for immune support, mint for digestion. Always research safety and consult a professional. Harvest in the morning after dew dries but before heat wilts essential oils.</p>
+        <p><strong>Chapter 10 – Designing for Wildlife:</strong> A truly green garden supports bees, butterflies, and birds. Leave a brush pile for toads and hedgehogs. Plant native oaks, willows, or serviceberries. Include a shallow water source with pebbles for pollinators. Avoid all pesticides — even “organic” ones like pyrethrin can harm bees if misused.</p>
+        <p><em>This guide continues across many more pages — each topic can be expanded into 2,000–5,000 words. Yewspire Garden Studio offers personalised e‑books and in‑depth courses covering pruning, greenhouse management, and landscape design.</em></p>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>📍 <strong>Yewspire Garden Studio</strong> — 42 Hedgecroft Lane, Evergreen Valley, EV9 8QT</p>
+            <p>📞 <strong>Garden Helpline:</strong> +44 (0) 7823 456789  |  ✉️ hello@yewspiregarden.com</p>
+            <p>🌿 Opening Hours: Mon–Sat 9am–6pm | Sunday 10am–4pm</p>
+            <p>© 2025 Yewspire Garden Studio — Cultivating Beauty, Naturally.</p>
+        </div>
+    </footer>
+</body>
+</html>

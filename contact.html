@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Contact Yewspire Garden Studio | Let's Grow Together</title>
+    <meta name="description" content="Reach out to Yewspire Garden Studio for gardening advice, landscape collaborations, or workshop inquiries. We'd love to hear from you.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf7f0;
+            color: #2c2b28;
+            line-height: 1.6;
+        }
+
+        /* Green & Brown Theme - consistent with main site */
+        :root {
+            --forest-green: #2c5e2e;
+            --olive-green: #4a6b3c;
+            --moss-green: #6b8c42;
+            --earth-brown: #6b4c3a;
+            --clay-brown: #8b5a3c;
+            --sand-brown: #c2a575;
+            --cream: #f9f3e6;
+            --soft-warning: #b1624b;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--forest-green), var(--olive-green));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--earth-brown);
+        }
+
+        .logo h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            font-family: 'Georgia', serif;
+        }
+
+        .logo p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--sand-brown);
+        }
+
+        nav {
+            background-color: var(--earth-brown);
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.2rem;
+        }
+
+        nav a {
+            color: var(--cream);
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            font-size: 1.05rem;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #ffe1a0;
+            text-decoration: underline;
+        }
+
+        .contact-hero {
+            background: linear-gradient(rgba(44, 94, 46, 0.75), rgba(107, 76, 58, 0.85)), url('https://images.pexels.com/photos/1092960/pexels-photo-1092960.jpeg?auto=compress&cs=tinysrgb&w=1600');
+            background-size: cover;
+            background-position: center 30%;
+            padding: 3.5rem 1rem;
+            text-align: center;
+            color: white;
+        }
+
+        .contact-hero h2 {
+            font-size: 2.8rem;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+        }
+
+        .contact-hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0.8rem auto 0;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 2rem auto;
+            padding: 0 24px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 2.5rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .info-card, .form-card {
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: 0.25s ease;
+            border-bottom: 5px solid var(--moss-green);
+        }
+
+        .info-card {
+            padding: 2rem 1.8rem;
+        }
+
+        .form-card {
+            padding: 2rem 2rem 2.5rem;
+        }
+
+        .info-card h3, .form-card h3 {
+            font-size: 1.9rem;
+            color: var(--forest-green);
+            margin-bottom: 1rem;
+            border-left: 6px solid var(--clay-brown);
+            padding-left: 1rem;
+        }
+
+        .contact-detail {
+            margin: 1.8rem 0;
+        }
+
+        .contact-detail p {
+            margin: 0.6rem 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            min-width: 40px;
+            display: inline-block;
+        }
+
+        .studio-hours {
+            background: #f3efe7;
+            padding: 1rem 1.4rem;
+            border-radius: 28px;
+            margin: 1.5rem 0;
+        }
+
+        .studio-hours h4 {
+            color: var(--earth-brown);
+            font-size: 1.3rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .social-links {
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            display: inline-block;
+            background: var(--olive-green);
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 60px;
+            text-decoration: none;
+            margin-right: 0.8rem;
+            margin-bottom: 0.6rem;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .social-links a:hover {
+            background: var(--clay-brown);
+            transform: translateY(-2px);
+        }
+
+        /* form styling */
+        .form-group {
+            margin-bottom: 1.4rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--earth-brown);
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd2bd;
+            border-radius: 40px;
+            font-family: inherit;
+            font-size: 1rem;
+            background-color: #fefcf8;
+            transition: 0.2s;
+        }
+
+        textarea {
+            border-radius: 28px;
+            resize: vertical;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--moss-green);
+            box-shadow: 0 0 0 3px rgba(107, 140, 66, 0.2);
+        }
+
+        .btn-submit {
+            background-color: var(--forest-green);
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 60px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 0.5rem;
+            width: 100%;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--clay-brown);
+            transform: scale(0.98);
+        }
+
+        .form-message {
+            margin-top: 1rem;
+            text-align: center;
+            font-weight: 500;
+            display: none;
+            padding: 0.6rem;
+            border-radius: 60px;
+        }
+
+        .form-message.success {
+            background-color: #d9e6c3;
+            color: #2c5e2e;
+            display: block;
+        }
+
+        .form-message.error {
+            background-color: #ffe0cf;
+            color: #b13e2d;
+            display: block;
+        }
+
+        .map-section {
+            margin: 2rem 0 2rem;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .map-section iframe {
+            width: 100%;
+            height: 320px;
+            border: 0;
+            display: block;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--forest-green);
+            margin: 2rem 0 1rem;
+            border-bottom: 3px solid var(--sand-brown);
+            display: inline-block;
+            width: auto;
+        }
+
+        .title-wrapper {
+            text-align: center;
+        }
+
+        .faq-mini {
+            background: #e9e1d4;
+            border-radius: 40px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .faq-mini h3 {
+            color: var(--earth-brown);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+        }
+
+        .faq-item strong {
+            color: var(--forest-green);
+        }
+
+        footer {
+            background-color: var(--forest-green);
+            color: var(--cream);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+            border-top: 8px solid var(--clay-brown);
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 800px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 1.8rem;
+            }
+            nav a {
+                margin: 0 0.6rem;
+            }
+            .contact-hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🌱 Yewspire Garden Studio</h1>
+            <p>Where the earth meets inspiration</p>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms Of Privacy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="cookies.html">Cookies Policy</a>
+    </nav>
+
+    <section class="contact-hero">
+        <h2>Let’s Cultivate Connections</h2>
+        <p>Reach out for garden consultations, workshop registrations, or just to share your growing journey — our team of horticulturalists is here to help.</p>
+    </section>
+
+    <div class="container">
+        <div class="contact-grid">
+            <!-- left side: contact info & details -->
+            <div class="info-card">
+                <h3>🌿 Get in touch</h3>
+                <div class="contact-detail">
+                    <p><span class="contact-icon">📍</span> <strong>Yewspire Garden Studio</strong><br>42 Hedgecroft Lane, Evergreen Valley, EV9 8QT, United Kingdom</p>
+                    <p><span class="contact-icon">📞</span> <strong>Garden Helpline:</strong> +44 (0) 7823 456789</p>
+                    <p><span class="contact-icon">✉️</span> <strong>Email:</strong> hello@yewspiregarden.com</p>
+                    <p><span class="contact-icon">💬</span> <strong>WhatsApp:</strong> +44 7700 123456 (text only, Mon-Fri)</p>
+                </div>
+                <div class="studio-hours">
+                    <h4>🌻 Studio & Nursery Hours</h4>
+                    <p>Monday – Saturday: 9:00 – 18:00<br>
+                    Sunday: 10:00 – 16:00<br>
+                    Bank Holidays: 10:00 – 15:00 (closed Christmas & New Year)</p>
+                    <p><em>🌧️ In severe weather, call ahead — we sometimes close the garden paths for safety.</em></p>
+                </div>
+                <div class="social-links">
+                    <strong style="display:block; margin-bottom: 10px;">Find us on social:</strong>
+                    <a href="#" aria-label="Instagram">📸 Instagram</a>
+                    <a href="#" aria-label="Pinterest">📌 Pinterest</a>
+                    <a href="#" aria-label="Facebook">🌿 Facebook</a>
+                    <a href="#" aria-label="YouTube">🎥 YouTube Tutorials</a>
+                </div>
+            </div>
+            
+            <!-- right side: contact form -->
+            <div class="form-card">
+                <h3>✍️ Send a message</h3>
+                <p style="margin-bottom: 1.2rem;">We’d love to hear your gardening questions, design inquiries, or feedback. We aim to reply within 48 hours.</p>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full name *</label>
+                        <input type="text" id="name" name="name" required placeholder="e.g. Eliza Green">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email address *</label>
+                        <input type="email" id="email" name="email" required placeholder="hello@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="topic">Topic *</label>
+                        <select id="topic" name="topic" required>
+                            <option value="" disabled selected>– Select one –</option>
+                            <option value="Gardening Advice">Gardening Advice / Plant Health</option>
+                            <option value="Landscape Design">Landscape Design Consultation</option>
+                            <option value="Workshops & Events">Workshops & Events</option>
+                            <option value="Partnership">Partnership or Press</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Tell us about your garden dreams or specific questions..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">🌱 Send message & grow together</button>
+                    <div id="formFeedback" class="form-message"></div>
+                    <p style="font-size: 0.8rem; margin-top: 12px; color: #6b5a48;">By submitting, you agree to our <a href="privacy.html" style="color: var(--clay-brown);">privacy policy</a>. We never share your data.</p>
+                </form>
+            </div>
+        </div>
+
+        <!-- embedded map (static but nice) -->
+        <div class="map-section">
+            <iframe 
+                title="Yewspire Garden Studio location map"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-1.556%2C53.803%2C-1.546%2C53.808&layer=mapnik&marker=53.8055%2C-1.551" 
+                allowfullscreen="" loading="lazy">
+            </iframe>
+            <div style="background: #e1d5c2; text-align: center; padding: 6px; font-size: 0.85rem;">📍 42 Hedgecroft Lane, Evergreen Valley — free parking & botanical library on site</div>
+        </div>
+
+        <!-- friendly FAQ / quick answers -->
+        <div class="faq-mini">
+            <h3>🌼 Before you contact us — quick answers</h3>
+            <div class="faq-item"><strong>🤔 Do you offer virtual garden consultations?</strong> Yes! We provide Zoom consultations for garden design, troubleshooting, and seasonal planning. Just select "Landscape Design" in the form.</div>
+            <div class="faq-item"><strong>🌾 Can I visit the studio without appointment?</strong> Absolutely — our garden grounds and nursery are open during studio hours. For specialised design sessions, please book ahead.</div>
+            <div class="faq-item"><strong>📦 Do you ship heirloom seeds / plants?</strong> We ship seed packets nationwide (UK only) and offer local plant delivery. For details, email us or check our shop page (coming soon).</div>
+            <div class="faq-item"><strong>🌳 I need urgent pest/disease advice — what's fastest?</strong> Call our helpline +44 (0) 7823 456789 (Mon-Sat 9am-4pm) or drop a WhatsApp message.</div>
+        </div>
+
+        <!-- Extra note: seasonal office hours & response time -->
+        <div style="text-align: center; background: #fcf8f0; padding: 1.5rem; border-radius: 60px; margin: 1rem 0;">
+            <p style="font-size: 1.1rem;">🍂 <strong>Autumn gardening tips hotline:</strong> Every Wednesday 2–4pm, speak directly with our head gardener. Free for Yewspire newsletter subscribers.</p>
+            <p>📩 For wholesale or trade inquiries, please use the contact form and mark 'Partnership' — we'll respond within one business day.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>📍 <strong>Yewspire Garden Studio</strong> — 42 Hedgecroft Lane, Evergreen Valley, EV9 8QT</p>
+            <p>📞 <strong>Garden Helpline:</strong> +44 (0) 7823 456789  |  ✉️ hello@yewspiregarden.com</p>
+            <p>🌿 Opening Hours: Mon–Sat 9am–6pm | Sunday 10am–4pm</p>
+            <p>© 2025 Yewspire Garden Studio — Cultivating Beauty, Naturally.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple client-side form validation with fake "send" simulation (educational/demo purpose)
+        (function() {
+            const form = document.getElementById('contactForm');
+            const feedbackDiv = document.getElementById('formFeedback');
+
+            form.addEventListener('submit', function(event) {
+                event.preventDefault();
+
+                // clear any previous styling
+                feedbackDiv.className = 'form-message';
+                feedbackDiv.style.display = 'none';
+                
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const topic = document.getElementById('topic').value;
+                const message = document.getElementById('message').value.trim();
+
+                // Validation
+                if (!name || name.length < 2) {
+                    showMessage('Please enter your full name (at least 2 characters).', 'error');
+                    return;
+                }
+                if (!email || !/^[^\s@]+@([^\s@.,]+\.)+[^\s@.,]{2,}$/.test(email)) {
+                    showMessage('Please provide a valid email address (e.g., name@example.com).', 'error');
+                    return;
+                }
+                if (!topic || topic === "") {
+                    showMessage('Please select a topic so we can route your message correctly.', 'error');
+                    return;
+                }
+                if (!message || message.length < 10) {
+                    showMessage('Please write your message (minimum 10 characters). We’d love to hear the details!', 'error');
+                    return;
+                }
+
+                // pretend to send data (simulate API call)
+                const submitBtn = form.querySelector('.btn-submit');
+                const originalText = submitBtn.textContent;
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending... 🌿';
+
+                setTimeout(() => {
+                    // success simulation – we log to console but treat as success
+                    console.log(`Message from ${name} (${email}) - Topic: ${topic}\nMessage: ${message}`);
+                    showMessage(`✨ Thank you, ${name}! Your green message has been planted. A Yewspire gardener will reply within 48 hours.`, 'success');
+                    form.reset();
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalText;
+                    
+                    // optional: reset feedback after 8 seconds
+                    setTimeout(() => {
+                        if(feedbackDiv.className.includes('success')) {
+                            feedbackDiv.style.display = 'none';
+                        }
+                    }, 7000);
+                }, 1000);
+            });
+
+            function showMessage(msg, type) {
+                feedbackDiv.textContent = msg;
+                feedbackDiv.className = `form-message ${type}`;
+                feedbackDiv.style.display = 'block';
+                // scroll into view gently
+                feedbackDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        })();
+    </script>
+</body>
+</html>

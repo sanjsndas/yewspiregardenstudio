@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yewspire Garden Studio | Terms of Service</title>
+    <meta name="description" content="Review the terms of service for Yewspire Garden Studio. Learn about our policies, user guidelines, and the ethical framework for our gardening community.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf7f0;
+            color: #2c2b28;
+            line-height: 1.6;
+        }
+
+        /* Green & Brown Theme - consistent with about page */
+        :root {
+            --forest-green: #2c5e2e;
+            --olive-green: #4a6b3c;
+            --moss-green: #6b8c42;
+            --earth-brown: #6b4c3a;
+            --clay-brown: #8b5a3c;
+            --sand-brown: #c2a575;
+            --cream: #f9f3e6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--forest-green), var(--olive-green));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--earth-brown);
+        }
+
+        .logo h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            font-family: 'Georgia', serif;
+        }
+
+        .logo p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--sand-brown);
+        }
+
+        nav {
+            background-color: var(--earth-brown);
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--cream);
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffe1a0;
+            text-decoration: underline;
+        }
+
+        .page-hero {
+            background: linear-gradient(rgba(44, 94, 46, 0.8), rgba(107, 76, 58, 0.85)), url('https://images.pexels.com/photos/1301856/pexels-photo-1301856.jpeg?auto=compress&cs=tinysrgb&w=1600');
+            background-size: cover;
+            background-position: center 30%;
+            min-height: 35vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 3rem 1rem;
+        }
+
+        .page-hero h1 {
+            font-size: 3.2rem;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+            margin-bottom: 0.5rem;
+        }
+
+        .page-hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2.5rem auto;
+            padding: 0 24px;
+        }
+
+        .terms-card {
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            padding: 2.5rem;
+            border: 1px solid #e2dccd;
+        }
+
+        .section-title {
+            font-size: 1.9rem;
+            color: var(--forest-green);
+            border-left: 6px solid var(--moss-green);
+            padding-left: 1rem;
+            margin: 2rem 0 1.2rem 0;
+        }
+
+        .section-title:first-of-type {
+            margin-top: 0;
+        }
+
+        .legal-date {
+            background: var(--cream);
+            padding: 0.8rem 1.2rem;
+            border-radius: 60px;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--earth-brown);
+            font-weight: 500;
+        }
+
+        .terms-card p {
+            margin-bottom: 1rem;
+            color: #3a3834;
+        }
+
+        .terms-card h3 {
+            color: var(--clay-brown);
+            font-size: 1.4rem;
+            margin: 1.5rem 0 0.5rem 0;
+        }
+
+        .terms-card ul, .terms-card ol {
+            margin: 0.8rem 0 1rem 2rem;
+        }
+
+        .terms-card li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: #f1efe2;
+            padding: 1.5rem;
+            border-radius: 28px;
+            margin: 1.8rem 0;
+            border-left: 5px solid var(--moss-green);
+        }
+
+        .highlight-box p {
+            margin-bottom: 0.5rem;
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--forest-green);
+            color: white;
+            padding: 0.7rem 1.8rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            margin-top: 2rem;
+        }
+
+        .btn-back:hover {
+            background-color: var(--olive-green);
+            transform: translateX(-4px);
+        }
+
+        footer {
+            background-color: var(--forest-green);
+            color: var(--cream);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+            border-top: 8px solid var(--clay-brown);
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .page-hero h1 { font-size: 2.2rem; }
+            nav a { display: inline-block; margin: 0.5rem; }
+            .terms-card { padding: 1.5rem; }
+            .section-title { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🌱 Yewspire Garden Studio</h1>
+            <p>Where the earth meets inspiration</p>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms Of Privacy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="cookies.html">Cookies Policy</a>
+    </nav>
+
+    <section class="page-hero">
+        <div>
+            <h1>Terms of Service</h1>
+            <p>Our shared promise — ethical, transparent, and rooted in respect</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="terms-card">
+            <div class="legal-date">📜 Effective Date: January 1st, 2025 | Last Updated: March 15, 2025</div>
+            
+            <p>Welcome to Yewspire Garden Studio ("Yewspire," "we," "us," or "our"). By accessing or using our website, services, workshops, consultations, or purchasing plants and products, you agree to comply with and be bound by these Terms of Service ("Terms"). Our mission is grounded in ecological stewardship and kindness — we ask that you share that spirit when engaging with our studio, online or in person.</p>
+            
+            <div class="section-title">1. Our Ethos & User Obligations</div>
+            <p>Yewspire Garden Studio provides gardening education, landscape design consultations, heirloom plants, seeds, and related digital content. You agree to use our services only for lawful purposes and in a way that does not infringe the rights of, restrict, or inhibit anyone else's use of our community. Harassment, misinformation, or any attempt to damage our ecological mission is strictly prohibited. We reserve the right to suspend access to any user violating these principles.</p>
+            
+            <div class="section-title">2. Services & Digital Content</div>
+            <p>Our website features articles, gardening guides, the "Yewspire Almanac" newsletter, and instructional videos. While we strive to provide accurate, research-backed horticultural information, gardening outcomes depend on countless variables (soil, climate, care). All content is for informational and educational purposes only; we do not guarantee specific plant growth results or harvest yields. For personalized advice, we recommend booking a consultation with our team.</p>
+            
+            <h3>2.1 Workshops & Events</h3>
+            <p>From time to time, Yewspire offers in-person workshops, online courses, and community seed swaps. Registration fees, if any, are clearly stated. Cancellations made 7 days prior to an event receive a full refund (minus any transaction fees). Cancellations within 48 hours are non-refundable but can be transferred to a future workshop within 6 months. In case Yewspire cancels an event, participants receive a full refund or credit.</p>
+            
+            <div class="section-title">3. Purchases & Product Policy</div>
+            <p>Our nursery and online shop offer plants, seeds, compost, tools, and eco-friendly garden accessories. All products are described to the best of our ability. Plant health is our priority; however, due to the perishable nature of live goods, we require customers to inspect deliveries within 48 hours. If a plant arrives damaged or unhealthy, please contact us at hello@yewspiregarden.com with photographic proof for a replacement or store credit. We do not offer returns on opened seeds or perishable soil amendments due to hygiene and sustainability standards.</p>
+            
+            <div class="highlight-box">
+                <p><strong>🌿 Peat-Free & Ethically Sourced Pledge:</strong> All our plants are grown in peat-free, organic mixes. We guarantee that no product sold intentionally harms pollinators or contains neonicotinoids. Should you find a discrepancy, we'll refund 150% of the purchase price as part of our Eco-Integrity Promise.</p>
+            </div>
+            
+            <div class="section-title">4. Consultations & Landscape Design</div>
+            <p>Yewspire provides garden design consultations, either onsite (within our service region) or virtual. A detailed proposal will outline the scope, timeline, fees, and planting plans. A non-refundable deposit of 30% is required to reserve design time. Final payment is due upon design delivery or before implementation begins. We retain intellectual property rights over all design concepts, mood boards, and planting schematics; however, clients receive a license to execute the design on their property. Any redesign or replication of our proprietary plans for commercial use is prohibited without written permission.</p>
+            
+            <div class="section-title">5. Intellectual Property</div>
+            <p>All original content on the Yewspire website — including text, graphics, logos, course materials, and instructional videos — is the property of Yewspire Garden Studio or our content contributors and is protected by copyright and trademark laws. You may download or print a single copy of blog posts or guides for personal, non-commercial use. You may not reproduce, distribute, modify, or republish our content without explicit written consent. For media inquiries or permissions, please contact us.</p>
+            
+            <div class="section-title">6. Community Guidelines & User-Generated Content</div>
+            <p>We love when you share your garden journeys! By posting comments, photos, or reviews on our website or social media channels, you grant Yewspire a non-exclusive, royalty-free license to feature your content (with credit) in our marketing or educational materials. You retain ownership. However, we reserve the right to remove any content that contains offensive language, misinformation about organic practices, or spam. Respectful disagreement is welcome; hostility is not.</p>
+            
+            <div class="section-title">7. Third-Party Links & Resources</div>
+            <p>Our website may contain links to independent partners (e.g., eco-friendly tool suppliers, seed banks). Yewspire is not responsible for the privacy practices, content, or accuracy of those external sites. Your interactions with third parties are subject to their own terms and policies.</p>
+            
+            <div class="section-title">8. Limitation of Liability</div>
+            <p>To the maximum extent permitted by law, Yewspire Garden Studio and its team shall not be held liable for any indirect, incidental, or consequential damages arising from the use of our advice, products, or website. Our total liability, if any, is limited to the amount you paid for a specific product or service within the last six months. Gardening involves physical activity and outdoor risks (tools, uneven terrain, allergens). By participating in workshops or following our guides, you assume responsibility for your own safety and adherence to local regulations.</p>
+            
+            <div class="section-title">9. Indemnification</div>
+            <p>You agree to indemnify and hold harmless Yewspire Garden Studio, its employees, volunteers, and affiliates from any claims, losses, or expenses (including legal fees) arising out of your misuse of our website, violation of these Terms, or infringement of any third-party rights.</p>
+            
+            <div class="section-title">10. Termination & Access Restrictions</div>
+            <p>We may suspend or terminate your access to our services, forums, or events if we determine you have violated these Terms. Termination does not waive any rights or remedies we may have. Upon termination, you must cease using any Yewspire proprietary material.</p>
+            
+            <div class="section-title">11. Governing Law & Dispute Resolution</div>
+            <p>These Terms are governed by the laws of England and Wales. Any dispute arising from these Terms or your use of Yewspire services shall first be attempted to be resolved through good-faith negotiation. If unresolved, disputes will be submitted to binding arbitration in Evergreen Valley, UK, unless otherwise required by consumer protection laws.</p>
+            
+            <div class="section-title">12. Modifications to the Terms</div>
+            <p>Yewspire Garden Studio reserves the right to update these Terms of Service at any time. When changes are material, we will post a notice on our website and update the "Last Updated" date. Your continued use of our services after such modifications confirms your acceptance. We encourage you to review this page periodically.</p>
+            
+            <div class="highlight-box">
+                <p><strong>📧 Questions or Concerns?</strong> Our team believes in clear communication. If any part of these Terms is unclear, or you wish to discuss a special circumstance, please reach out to our Legal & Ethics Coordinator at <strong>legal@yewspiregarden.com</strong> or call <strong>+44 (0) 7823 456789</strong>. We aim to respond within 5 business days.</p>
+            </div>
+            
+            <p style="margin-top: 1rem;"><strong>Thank you for being part of the Yewspire community.</strong> By respecting these guidelines, you help cultivate a garden of trust, sustainability, and mutual growth — values that make our studio truly flourish.</p>
+            
+            <a href="index.html" class="btn-back">← Back to Homepage</a>
+        </div>
+        
+        <!-- small eco-badge addition consistent with about page theme -->
+        <div style="text-align: center; margin: 2.5rem 0 0.5rem;">
+            <div style="background: #e9e1d4; border-radius: 60px; padding: 0.6rem 1.5rem; display: inline-block; font-size: 0.85rem;">
+                🌱 Yewspire's Terms embrace the principles of Fairness, Transparency, and Earth-Care.
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>📍 <strong>Yewspire Garden Studio</strong> — 42 Hedgecroft Lane, Evergreen Valley, EV9 8QT</p>
+            <p>📞 <strong>Garden Helpline:</strong> +44 (0) 7823 456789  |  ✉️ hello@yewspiregarden.com</p>
+            <p>🌿 Opening Hours: Mon–Sat 9am–6pm | Sunday 10am–4pm</p>
+            <p>© 2025 Yewspire Garden Studio — Cultivating Beauty, Naturally.</p>
+        </div>
+    </footer>
+</body>
+</html>
